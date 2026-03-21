@@ -22,3 +22,4 @@ attackk
 putop
 putin
 daybet
+file
